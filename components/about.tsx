@@ -28,7 +28,7 @@ export default function About() {
           <Reveal className="about-text">
             <p>
               {
-                "I'm Johan Louis Lopez, an aspiring Front-End Developer with a strong interest in Front-End Development and UI/UX Design. I enjoy creating websites that combine clean design, responsive layouts, and functional user experiences."
+                "I'm Johan Louis Lopez, a Front-End Developer with a strong interest in Front-End Development and UI/UX Design. I enjoy creating websites that combine clean design, responsive layouts, and functional user experiences."
               }
             </p>
             <p>
